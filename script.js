@@ -188,6 +188,7 @@ const publications = [
   },
   {
     year: 2026,
+    month: 11,
     title: "智能体驱动的自动化渗透测试：进展、挑战与展望",
     rank: "Unranked",
     authors: "王鹏飞, 张文华, 王恩泽, 周源, 陈安莹, 夏天, 陶仪, 解炜",
@@ -504,6 +505,7 @@ const publications = [
   },
   {
     year: 2023,
+    month: 12,
     title: "The Progress, Challenges, and Perspectives of Directed Greybox Fuzzing",
     rank: "CCF B",
     authors: "Pengfei Wang, Xu Zhou, Tai Yue, Peihong Lin, Yingying Liu, Kai Lu",
@@ -512,6 +514,7 @@ const publications = [
   },
   {
     year: 2022,
+    month: 11,
     title: "From Release to Rebirth: Exploiting Thanos Objects in Linux Kernel",
     rank: "CCF A",
     authors: "Danjun Liu, Pengfei Wang, Xu Zhou, Wei Xie, Gen Zhang, Zhenhao Luo, Tai Yue, Baosheng Wang",
@@ -548,6 +551,7 @@ const publications = [
   },
   {
     year: 2021,
+    month: 6,
     title: "ARGUS: Assessing Unpatched Vulnerable Devices on the Internet via Efficient Firmware Recognition",
     rank: "CCF C",
     authors: "Wei Xie, Chao Zhang, Pengfei Wang, Zhenhua Wang, Qiang Yang",
@@ -575,6 +579,7 @@ const publications = [
   },
   {
     year: 2020,
+    month: 10,
     title: "Sabotaging the System Boundary: A Study of the Inter-boundary Vulnerability",
     rank: "CCF C",
     authors: "Pengfei Wang, Xu Zhou, Kai Lu",
@@ -583,6 +588,7 @@ const publications = [
   },
   {
     year: 2019,
+    month: 8,
     title: "AVPredictor: Comprehensive Prediction and Detection of Atomicity Violations",
     rank: "CCF C",
     authors: "Pengfei Wang, Jens Krinke, Xu Zhou, Kai Lu",
@@ -591,6 +597,7 @@ const publications = [
   },
   {
     year: 2019,
+    month: 4,
     title: "DFTracker: Detecting Double-Fetch Bugs by Multi-Taints Parallel Tracking",
     rank: "CCF C",
     authors: "Pengfei Wang, Kai Lu, Gen Li, Xu Zhou",
@@ -599,6 +606,7 @@ const publications = [
   },
   {
     year: 2018,
+    month: 6,
     title: "DFTinker: Detecting and Fixing Double-fetch Bugs in an Automated Way",
     rank: "CCF C",
     authors: "Yingqi Luo, Pengfei Wang, Xu Zhou, Kai Lu",
