@@ -178,6 +178,7 @@ const translations = {
 const publications = [
   {
     year: 2026,
+    month: 11,
     title: "Epistemic-Stance Poisoning: A Stealthy Residual Channel that Derails Multi-Hop LLM Agents",
     rank: "CCF C",
     authors: "Xingfu Zhou, Pengfei Wang",
@@ -196,6 +197,7 @@ const publications = [
   },
   {
     year: 2026,
+    month: 7,
     title: "MulDeco: A Multi-Agent Program Optimizer for File-Level Binary Decompilation",
     rank: "CCF C",
     authors: "Yifan Li, Pengfei Wang, Junyang Qiu, Wei Xie, Jianming Zheng, Shuitao Gan",
@@ -554,6 +556,7 @@ const publications = [
   },
   {
     year: 2021,
+    month: 3,
     title: "HashMTI: Scalable Mutation-based Taint Inference with Hash Records",
     rank: "CCF B",
     authors: "Xiangdong Kong, Yong Tang, Pengfei Wang, Shuning Wei, Tai Yue",
@@ -604,6 +607,7 @@ const publications = [
   },
   {
     year: 2018,
+    month: 3,
     title: "Untrusted Hardware Causes Double-fetch Problems in the I/O Memory",
     rank: "CCF B",
     authors: "Kai Lu, Pengfei Wang, Gen Li, Xu Zhou",

@@ -57,6 +57,7 @@ button, select { font: inherit; }
   font-weight: 680;
 }
 .site-nav a:hover { color: var(--accent); background: var(--accent-soft); }
+.site-nav .legacy-header-link { color: var(--warm); font-weight: 760; }
 .language-toggle, .nav-toggle {
   height: 38px;
   min-width: 44px;
@@ -115,7 +116,7 @@ button, select { font: inherit; }
 h1, h2, h3, p { margin-top: 0; }
 h1 {
   margin-bottom: 5px;
-  font-size: clamp(2.15rem, 4vw, 3.15rem);
+  font-size: clamp(1.9rem, 3.2vw, 2.65rem);
   line-height: 1.08;
   letter-spacing: 0;
 }
@@ -467,7 +468,7 @@ details ul { margin: 0 0 17px; padding-left: 22px; color: var(--muted); }
   .hero { grid-template-columns: 1fr; margin-inline: 17px; padding-block: 38px 48px; }
   .profile-column { display: flex; flex-direction: column; align-items: center; }
   .portrait { width: 180px; }
-  h1 { font-size: 2.15rem; }
+  h1 { font-size: 1.9rem; }
   .affiliation-line { display: block; }
   .hero-role { margin-top: 2px; }
   h1 small { display: block; margin: 7px 0 0; }
