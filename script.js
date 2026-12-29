@@ -21,6 +21,7 @@ const translations = {
     news2026b: "论文“Not All Paths Are Equal: Multi-path Optimization for Directed Hybrid Fuzzing”发表于ACM TOSEM（CCF A）。",
     news2026e: "论文“Will This Answer Survive More Search? Forecasting Evidence Fragility in Generative Search”被AAAI 2027录用（CCF A）。",
     news2026f: "论文“Salience Induction in Multi-Hop RAG Agents: Truth-Preserving Binding Attacks and Defense”被IEEE TIFS录用（CCF A）。",
+    news2026g: "论文“BinSE: Robust Binary Code Similarity Detection for Semantic Substitutions”被IEEE TIFS录用（CCF A）。",
     news2026c: "赴开罗参加ICEENG-IICC 2026智能计算和网络空间安全创新学术会议并作论文宣讲。",
     news2026d: "作为论坛召集人承办第八届网络空间安全创新“纵横”论坛“固件仿真与安全性分析”分论坛，论文《智能体安全威胁及发展趋势分析》获论坛激励计划论文。",
     news2025a: "论文“Efficient Forward-Edge Control-Flow Integrity for COTS Binaries via Arm BTI”发表于IEEE TIFS（CCF A）。",
@@ -79,7 +80,7 @@ const translations = {
     exchangeEyebrow: "学术交流",
     exchangeTitle: "学术交流",
     legacyLink: "旧版个人主页",
-    lastUpdated: "本主页最后更新时间：2026年12月16日",
+    lastUpdated: "本主页最后更新时间：2026年12月29日",
     exchangeIntro: "参加和组织学术会议、学术报告及同行交流活动。下列位置已预留，可将本人会议现场照片放入assets/exchange目录后直接替换。",
     backTop: "返回顶部",
     pdf: "PDF",
@@ -110,6 +111,7 @@ const translations = {
     news2026b: "\"Not All Paths Are Equal: Multi-path Optimization for Directed Hybrid Fuzzing\" appeared in ACM TOSEM (CCF A).",
     news2026e: "\"Will This Answer Survive More Search? Forecasting Evidence Fragility in Generative Search\" was accepted to AAAI 2027 (CCF A).",
     news2026f: "\"Salience Induction in Multi-Hop RAG Agents: Truth-Preserving Binding Attacks and Defense\" was accepted by IEEE TIFS (CCF A).",
+    news2026g: "\"BinSE: Robust Binary Code Similarity Detection for Semantic Substitutions\" was accepted by IEEE TIFS (CCF A).",
     news2026c: "Attended ICEENG-IICC 2026 on intelligent computing and cyberspace security in Cairo and presented a paper.",
     news2026d: "Convened the Firmware Emulation and Security Analysis forum at the 8th Cyberspace Security Innovation Zongheng Forum; the paper \"Analysis of Security Threats and Development Trends of Agents\" received a Zongheng Forum incentive-plan paper award.",
     news2025a: "\"Efficient Forward-Edge Control-Flow Integrity for COTS Binaries via Arm BTI\" appeared in IEEE TIFS (CCF A).",
@@ -168,7 +170,7 @@ const translations = {
     exchangeEyebrow: "Academic Exchange",
     exchangeTitle: "Academic Exchange",
     legacyLink: "Previous Homepage",
-    lastUpdated: "Last updated: December 16, 2026",
+    lastUpdated: "Last updated: December 29, 2026",
     exchangeIntro: "Selected conference organization, invited talks, and academic exchange activities.",
     backTop: "Back to top",
     pdf: "PDF",
@@ -180,6 +182,16 @@ const translations = {
 };
 
 const publications = [
+  {
+    year: 2026,
+    month: 12,
+    title: "BinSE: Robust Binary Code Similarity Detection for Semantic Substitutions",
+    rank: "CCF A",
+    authors: "Zhenhao Luo, Pengfei Wang, Baosheng Wang, Wei Xie, Xu Zhou, Zixuan Liang, Shuhui Chen",
+    venue: "IEEE Transactions on Information Forensics and Security (TIFS)",
+    pdf: "assets/papers/binse-tifs-2026.pdf",
+    corresponding: true,
+  },
   {
     year: 2026,
     month: 12,
